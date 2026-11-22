@@ -71,3 +71,20 @@ this is a WIP, a Read the Docs website is planned
 - Cater to common use cases, leave the door open for the rare ones
 - Prefer local solutions
 - Don't use complex canned solutions for simple problems
+
+[Modular Game Architecture - GDQuest](https://www.gdquest.com/library/modular_game_architecture/)
+- Add-ons are libraries made in-house for tools and APIs that work in any 3D game [or in FoxFabric's case any game]
+- Can only talk to the Godot engine itself
+- Cannot call code from other add-ons or game systems
+- Must be truly independent
+
+
+## Note
+
+This is a full refactor of https://github.com/tateorrtot/foxfabric-godot-addon.
+
+*Why?*
+
+I architected it really poorly and LLMs started to plague and ruin my codebase while taking the joy out of game architecture for me. [No - LLMs can not program!](https://schestowitz.com/Weblog/archives/2026/08/31/richard-stallman-llms-lack-intelligence-do-injustice/)
+
+This new strategy of multiple refactors and human-made code is supposed to force things to stay clean.
