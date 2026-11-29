@@ -9,8 +9,6 @@
 **FoxFabric is a lightweight, general purpose library for Godot 4,** built from small
 independent micro-addons written in GDScript.
 
-*All assets (including code) are human-made across all FoxFabric repos.*
-
 ![A stylized character running in a blocky demo scene](content/character_running.png)
 
 ## Philosophy / Why?
@@ -78,13 +76,7 @@ this is a WIP, a Read the Docs website is planned
 - Cannot call code from other add-ons or game systems
 - Must be truly independent
 
-
-## Note
-
-This is a full refactor of https://github.com/tateorrtot/foxfabric-godot-addon.
-
-*Why?*
-
-I architected it really poorly and LLMs started to plague and ruin my codebase while taking the joy out of game architecture for me. [No - LLMs can not program!](https://schestowitz.com/Weblog/archives/2026/08/31/richard-stallman-llms-lack-intelligence-do-injustice/)
-
-This new strategy of multiple refactors and human-made code is supposed to force things to stay clean.
+[Misc]
+- Stay unopinionated when possible, build things like an onion where each layer can be peeled back
+- Pipelines when problems are complex or recurring
+- Be data driven
