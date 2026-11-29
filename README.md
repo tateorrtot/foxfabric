@@ -80,3 +80,8 @@ Misc - From personal experience
 - Stay unopinionated when possible, build things like an onion where each layer can be peeled back
 - Pipelines when problems are complex or recurring
 - Be data driven
+
+
+## Contributing
+
+Follow [Godot's "Rule for contributors"](https://contributing.godotengine.org/en/latest/development/contribution_rules.html)
