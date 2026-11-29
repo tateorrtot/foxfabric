@@ -76,7 +76,7 @@ this is a WIP, a Read the Docs website is planned
 - Cannot call code from other add-ons or game systems
 - Must be truly independent
 
-[Misc]
+Misc
 - Stay unopinionated when possible, build things like an onion where each layer can be peeled back
 - Pipelines when problems are complex or recurring
 - Be data driven
